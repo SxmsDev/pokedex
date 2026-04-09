@@ -43,3 +43,53 @@ El proyecto fue desarrollado usando la librería de JavaScript [Angular](https:/
 
 ## Referencias
 [Keiler Mora](https://github.com/keilermora)
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+PokeDex - Despliegue en la Nube
+Obtención del código fuente
+
+Para comenzar el proyecto, utilicé el repositorio base proporcionado por el docente. Primero cloné el repositorio en mi equipo con el siguiente comando:
+
+git clone https://github.com/rcuello/ac4dem1a.git
+
+Luego accedí a la carpeta específica donde se encontraba el proyecto de la PokeDex:
+
+cd ac4dem1a/sistemas-distribuidos/poke-dex-lab
+
+Después de esto, eliminé el historial de Git del repositorio original para poder trabajar sobre uno propio:
+
+rm -rf .git
+
+Posteriormente inicialicé un nuevo repositorio, agregué los archivos y realicé el primer commit:
+
+git init
+git add .
+git commit -m "Primer commit pokedex"
+
+Finalmente, conecté el proyecto con mi repositorio en GitHub y subí el código:
+
+git remote add origin https://github.com/SxmsDev/pokedex.git
+git branch -M main
+git push -u origin main
+Creación de cuenta en Azure for Students
+
+Para poder desplegar la aplicación en la nube, creé una cuenta en Azure utilizando el programa de estudiantes.
+
+Primero ingresé al sitio oficial de Microsoft Azure y accedí a la sección "Free for Students". Luego inicié el registro con mi correo institucional.
+
+Posteriormente, completé un formulario donde se solicitaba información personal como dirección, número de teléfono y el nombre de la institución educativa.
+
+Como parte del proceso de seguridad, Microsoft solicitó una verificación adicional mediante la aplicación Microsoft Authenticator. Desde mi dispositivo móvil, aprobé la solicitud de inicio de sesión, lo que permitió completar la validación de identidad.
+
+Una vez finalizado el proceso, obtuve acceso al portal de Azure, lo que me permitió continuar con el despliegue de la aplicación.
+
+Dificultades encontradas
+
+Durante el desarrollo de esta fase, se presentaron algunos inconvenientes:
+
+Al intentar subir el código al repositorio, se generó un error de permisos (error 403), debido a que inicialmente se estaba utilizando una cuenta de GitHub diferente a la del repositorio creado.
+Se presentó dificultad al no recordar la contraseña de una cuenta anterior, lo que obligó a trabajar con una nueva cuenta y repositorio.
+Git mantenía credenciales almacenadas de la cuenta anterior, lo que generaba conflictos al realizar el comando git push. Este problema se solucionó eliminando las credenciales guardadas en el sistema.
+
+Estos inconvenientes fueron resueltos mediante la correcta configuración del repositorio remoto y la autenticación adecuada utilizando un token de acceso personal.
